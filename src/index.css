@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+
+  /* Bauhaus / editorial — acid lime, flame, ink on paper */
+  --color-acid: #c8f135;
+  --color-flame: #ff4d2e;
+  --color-ink: #111111;
+  --color-paper: #f5f3ee;
+}
